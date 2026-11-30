@@ -1,0 +1,13 @@
+# Compiled output
+out/
+*.class
+
+# IntelliJ
+.idea/
+*.iml
+
+# Zip de entrega
+*.zip
+
+# macOS
+.DS_Store
